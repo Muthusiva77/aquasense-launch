@@ -1,0 +1,213 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AquaSense Smart Sip - Promotional Poster</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background-color: #18181b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .poster-sheet {
+      width: 100%;
+      max-width: 640px;
+      min-height: 900px;
+      background: linear-gradient(160deg, #0f292e 0%, #133c43 52%, #0a1f24 100%);
+      border-radius: 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.7);
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .font-display {
+      font-family: 'Fraunces', serif;
+    }
+    .led-glow {
+      filter: drop-shadow(0 0 12px #5eead4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Promotional Poster Container (Part B Requirements) -->
+  <div class="poster-sheet p-7 sm:p-10 border border-teal-400/25">
+    
+    <!-- Subtle Decorative Background Glows -->
+    <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-teal-400/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-24 -left-24 w-72 h-72 rounded-full bg-orange-500/15 blur-3xl pointer-events-none"></div>
+
+    <!-- 1. Product Name, Logo & Launch Tag -->
+    <header class="relative z-10 flex flex-wrap justify-between items-center gap-4">
+      <div class="flex items-center gap-3.5">
+        <div class="w-12 h-12 rounded-xl bg-teal-400 flex items-center justify-center shadow-lg">
+          <i class="fa-solid fa-droplet text-2xl text-[#0f292e]"></i>
+        </div>
+        <div>
+          <h2 class="font-bold text-lg tracking-[0.22em] text-teal-300 leading-none">AQUASENSE</h2>
+          <span class="text-xs tracking-[0.28em] text-slate-300 uppercase font-medium">Smart Sip</span>
+        </div>
+      </div>
+
+      <span class="bg-orange-500 text-white font-bold text-xs px-4 py-1.5 rounded-full uppercase tracking-wider shadow-md">
+        India Launch Special
+      </span>
+    </header>
+
+    <!-- Catchy Headline -->
+    <section class="relative z-10 text-center mt-6">
+      <p class="text-teal-300 text-xs font-bold uppercase tracking-[0.25em] mb-2">
+        Self-Cleaning • Temperature Controlled • Smart Hydration
+      </p>
+      <h1 class="font-display font-black text-4xl sm:text-5xl leading-[1.1] text-white">
+        Don’t Just Drink.<br>
+        <span class="text-teal-300">Hydrate Smarter.</span>
+      </h1>
+    </section>
+
+    <!-- 2. Attractive Product Image + 3. Main Product Features -->
+    <section class="relative z-10 my-6 grid grid-cols-1 sm:grid-cols-12 items-center gap-5">
+      
+      <!-- Left Feature Cards -->
+      <div class="sm:col-span-4 space-y-4">
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 p-4 rounded-2xl">
+          <div class="w-9 h-9 rounded-lg bg-teal-400/20 text-teal-300 flex items-center justify-center mb-2">
+            <i class="fa-solid fa-shield-virus text-lg"></i>
+          </div>
+          <h3 class="font-bold text-sm text-white">UV-C Purification</h3>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">Kills 99.9% germs &amp; viruses in 60 seconds.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 p-4 rounded-2xl">
+          <div class="w-9 h-9 rounded-lg bg-orange-500/20 text-orange-400 flex items-center justify-center mb-2">
+            <i class="fa-regular fa-bell text-lg"></i>
+          </div>
+          <h3 class="font-bold text-sm text-white">Smart Glow Ring</h3>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">Hourly LED pulses remind you to sip on time.</p>
+        </div>
+      </div>
+
+      <!-- Center Custom Smart Bottle Illustration -->
+      <div class="sm:col-span-4 flex flex-col items-center justify-center relative py-2">
+        <div class="absolute w-48 h-48 rounded-full bg-teal-400/20 blur-2xl"></div>
+        <svg viewBox="0 0 200 410" class="w-44 h-80 drop-shadow-2xl relative z-10" aria-label="AquaSense Smart Sip Bottle Illustration">
+          <defs>
+            <linearGradient id="steelBody" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#09191d" />
+              <stop offset="42%" stop-color="#1b434b" />
+              <stop offset="100%" stop-color="#081518" />
+            </linearGradient>
+            <linearGradient id="waterWave" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#0d9488" stop-opacity="0.15" />
+            </linearGradient>
+          </defs>
+
+          <!-- Top UV-C Smart Cap -->
+          <rect x="64" y="14" width="72" height="38" rx="12" fill="#18181b" stroke="#3f3f46" stroke-width="2" />
+          <rect x="84" y="22" width="32" height="4" rx="2" fill="#5eead4" opacity="0.8" />
+
+          <!-- Glowing Hourly Reminder LED Ring -->
+          <rect x="60" y="53" width="80" height="10" rx="5" fill="#5eead4" class="led-glow" />
+
+          <!-- Tapered Neck -->
+          <path d="M64 63 L136 63 L148 102 L52 102 Z" fill="#112e34" />
+
+          <!-- Main Double-Wall Insulated Body -->
+          <rect x="50" y="100" width="100" height="285" rx="26" fill="url(#steelBody)" stroke="#5eead4" stroke-opacity="0.4" stroke-width="1.5" />
+
+          <!-- Inner Water Wave Graphic -->
+          <path d="M51 255 Q100 228 149 255 L149 358 Q149 384 123 384 L77 384 Q51 384 51 358 Z" fill="url(#waterWave)" />
+
+          <!-- Droplet Emblem -->
+          <path d="M100 135 L109 148 A11 11 0 1 1 91 148 Z" fill="#5eead4" />
+
+          <!-- Vertical Branding -->
+          <text x="100" y="235" fill="#f8fafc" font-family="DM Sans, sans-serif" font-weight="700" font-size="14" letter-spacing="4" text-anchor="middle" transform="rotate(-90 100 235)">AQUASENSE</text>
+        </svg>
+      </div>
+
+      <!-- Right Feature Cards -->
+      <div class="sm:col-span-4 space-y-4">
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 p-4 rounded-2xl">
+          <div class="w-9 h-9 rounded-lg bg-teal-400/20 text-teal-300 flex items-center justify-center mb-2">
+            <i class="fa-solid fa-temperature-low text-lg"></i>
+          </div>
+          <h3 class="font-bold text-sm text-white">24-Hr Ice Cold</h3>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">Double-wall steel built for Indian summers.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 p-4 rounded-2xl">
+          <div class="w-9 h-9 rounded-lg bg-orange-500/20 text-orange-400 flex items-center justify-center mb-2">
+            <i class="fa-solid fa-mobile-screen text-lg"></i>
+          </div>
+          <h3 class="font-bold text-sm text-white">Bluetooth App</h3>
+          <p class="text-xs text-slate-300 mt-1 leading-relaxed">Weather-synced daily hydration tracking.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 4. Special Offer / Introductory Price & 5. Strong Call to Action -->
+    <section class="relative z-10 bg-[#fafaf9] text-[#18181b] rounded-2xl p-5 sm:p-6 shadow-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="inline-block bg-orange-500 text-white text-[11px] font-bold uppercase px-3 py-1 rounded-full tracking-wider">
+          Introductory Offer • Save 25%
+        </span>
+        <div class="flex items-baseline gap-3 mt-1.5">
+          <span class="font-display font-black text-4xl text-[#0f292e]">₹1,499</span>
+          <span class="text-sm line-through font-semibold text-stone-400">MRP ₹1,999</span>
+        </div>
+        <p class="text-xs font-medium text-stone-600 mt-0.5">
+          Includes FREE Magnetic USB-C Charger &amp; 1-Year Warranty
+        </p>
+      </div>
+
+      <div class="text-center sm:text-right w-full sm:w-auto">
+        <a href="#order" onclick="return false;" class="inline-block w-full sm:w-auto bg-[#0f292e] hover:bg-[#163b42] text-teal-300 font-bold text-sm px-6 py-3.5 rounded-xl shadow-lg uppercase tracking-wider transition">
+          Upgrade Your Sip Now <i class="fa-solid fa-arrow-right ml-1.5"></i>
+        </a>
+        <p class="text-[11px] font-bold text-stone-500 mt-1.5">
+          Also on Amazon, Flipkart &amp; Blinkit
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. Contact & Website Details -->
+    <footer class="relative z-10 mt-6 pt-4 border-t border-white/15 flex flex-wrap justify-between items-center gap-4 text-xs">
+      <div class="space-y-1">
+        <p class="font-bold text-white text-sm flex items-center gap-2">
+          <i class="fa-solid fa-globe text-teal-300"></i> www.aquasensesmart.in
+        </p>
+        <p class="text-slate-300">
+          <i class="fa-solid fa-phone text-orange-400 mr-1"></i> Toll-Free: 1800-123-AQUA &nbsp;|&nbsp;
+          <i class="fa-brands fa-instagram text-teal-300 mr-1"></i> @AquaSenseIndia
+        </p>
+      </div>
+
+      <div class="flex items-center gap-2.5 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15">
+        <div class="w-9 h-9 bg-white p-1 rounded-md grid grid-cols-3 gap-0.5">
+          <div class="bg-[#0f292e]"></div><div class="bg-white"></div><div class="bg-[#0f292e]"></div>
+          <div class="bg-white"></div><div class="bg-[#0f292e]"></div><div class="bg-white"></div>
+          <div class="bg-[#0f292e]"></div><div class="bg-[#0f292e]"></div><div class="bg-[#0f292e]"></div>
+        </div>
+        <span class="text-[11px] font-semibold text-teal-200 leading-tight">
+          Scan QR to<br>Claim 25% Off
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
